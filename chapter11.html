@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chapter 11: Getting to Know CSS</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .demo-box { width:120px; height:50px; margin:5px; display:inline-block; }
+  </style>
+</head>
+<body>
+  <h2 class="chapter-header" id="heading">Chapter 11: GETTING TO KNOW CSS</h2>
+
+  <div class="tag-section">
+    <h3>CSS Syntax</h3>
+    <div class="tag-demo">
+      <p style="color:red; font-size:20px;">This is styled with inline CSS.</p>
+    </div>
+  </div>
+
+  <div class="tag-section">
+    <h3>Comments</h3>
+    <div class="tag-demo">
+      <p>Open the source code to see <code>/* CSS Comment */</code>.</p>
+    </div>
+  </div>
+
+  <div class="tag-section">
+    <h3>Units</h3>
+    <div class="tag-demo">
+      <div class="demo-box" style="background:lightblue; width:5cm;">5cm wide</div>
+      <div class="demo-box" style="background:lightgreen; width:100px;">100px wide</div>
+      <div class="demo-box" style="background:lightcoral; width:10em;">10em wide</div>
+      <div class="demo-box" style="background:khaki; width:20rem;">20rem wide</div>
+    </div>
+  </div>
+
+  <div class="tag-section">
+    <h3>Shorthand Properties</h3>
+    <div class="tag-demo">
+      <p style="margin:10px 20px; border:2px solid blue; padding:5px;">
+        This uses shorthand margin & border.
+      </p>
+    </div>
+  </div>
+
+  <div class="tag-section">
+    <h3>Where to put CSS</h3>
+    <div class="tag-demo">
+      <p style="color:purple;">This is Inline CSS.</p>
+      <p class="internal">This is Internal CSS.</p>
+    </div>
+    <style>
+      .internal { color: teal; }
+    </style>
+  </div>
+</body>
+</html>

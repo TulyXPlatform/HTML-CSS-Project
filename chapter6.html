@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 6: HTML Multimedia</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .media-box {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 10px;
+            margin: 10px 0;
+            background: #f9f9f9;
+        }
+        audio, video {
+            display: block;
+            margin: 10px auto;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h2 class="chapter-header" id="heading">Chapter 6: HTML MULTIMEDIA</h2>
+
+    <!-- Audio Section -->
+    <div class="tag-section">
+        <h3>.1 Audio</h3>
+        <div class="tag-demo">
+            <div class="head-demo">
+                <p>
+                    The <strong>audio</strong> element is used to embed sound into a webpage.  
+                    Supported formats: MP3, WAV, and OGG (MP3 recommended).
+                </p>
+                <ul style="margin-left: 7px;">
+                    <li><strong>controls</strong> – shows play/pause, timeline, volume</li>
+                    <li><strong>autoplay</strong> – plays audio automatically</li>
+                    <li><strong>muted</strong> – starts with no sound</li>
+                    <li><strong>loop</strong> – repeats automatically</li>
+                    <li><strong>preload</strong> – load audio when page loads</li>
+                </ul>
+
+                <div class="media-box">
+                    <h4>Example 1: Audio with multiple sources</h4>
+                    <audio controls autoplay loop>
+                        <source src="audio.ogg" type="audio/ogg" />
+                        <source src="audio.mp3" type="audio/MP3" />
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+
+                <div class="media-box">
+                    <h4>Example 2: Audio with src attribute</h4>
+                    <audio controls autoplay loop src="audio.mp3"></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Section -->
+    <div class="tag-section">
+        <h3>.2 Video</h3>
+        <div class="tag-demo">
+            <div class="head-demo">
+                <p>
+                    The <strong>video</strong> element is used to embed video into a webpage.  
+                    Supported formats: MP4, WebM, OGG (MP4 recommended).
+                </p>
+                <ul style="margin-left: 7px;">
+                    <li><strong>controls</strong> – shows play/pause, timeline, volume</li>
+                    <li><strong>autoplay</strong> – plays video automatically</li>
+                    <li><strong>muted</strong> – starts with no sound</li>
+                    <li><strong>loop</strong> – repeats automatically</li>
+                    <li><strong>preload</strong> – load video when page loads</li>
+                    <li><strong>width / height</strong> – set player size</li>
+                </ul>
+
+                <div class="media-box">
+                    <h4>Example 1: Video with src attribute</h4>
+                    <video src="video.mp4" controls  loop width="320" height="240"></video>
+                </div>
+
+                <div class="media-box">
+                    <h4>Example 2: Video with multiple sources</h4>
+                    <video width="320" height="240"  controls>
+                        <source src="video.mp4" type="video/mp4" />
+                        <source src="video.ogg" type="video/ogg" />
+                        Your browser does not support the video element.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

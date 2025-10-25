@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter 16: CSS Text</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .tag-demo {
+      margin: 10px 0;
+    }
+    .head-demo {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 5px 0;
+    }
+    .text-box {
+      width: 250px;
+      border: 1px solid #000;
+      padding: 5px;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <h2 class="chapter-header">Chapter 16: CSS Text</h2>
+
+  <!-- Text Rendering -->
+  <div class="tag-section">
+    <h3>Text Rendering</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="color:red;">This text is red</p>
+        <p class="text-box" style="text-decoration-line: line-through;">Line-through</p>
+        <p class="text-box" style="text-decoration-line: overline underline; text-decoration-color: red;">Overline + Underline</p>
+        <p class="text-box" style="text-decoration-line: underline; text-decoration-thickness: 5px;">Thick underline</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Text Decoration Style -->
+  <div class="tag-section">
+    <h3>Text Decoration Styles</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="text-decoration: underline double;">Double</p>
+        <p class="text-box" style="text-decoration: underline dotted;">Dotted</p>
+        <p class="text-box" style="text-decoration: underline dashed;">Dashed</p>
+        <p class="text-box" style="text-decoration: underline wavy;">Wavy</p>
+        <p class="text-box" style="text-decoration: underline red wavy 3px;">Shorthand</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Text Transform -->
+  <div class="tag-section">
+    <h3>Text Transform</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="text-transform: uppercase;">Uppercase</p>
+        <p class="text-box" style="text-transform: lowercase;">lowercase</p>
+        <p class="text-box" style="text-transform: capitalize;">Capitalize First Letter</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- White Space -->
+  <div class="tag-section">
+    <h3>Handling White Spaces</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="white-space: pre-wrap;">
+This    text  preserves
+line breaks     and   spaces.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Text Overflow -->
+  <div class="tag-section">
+    <h3>Text Overflow</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="white-space: nowrap; overflow: hidden; text-overflow: clip;">Overflow Clip Example: this text is clipped</p>
+        <p class="text-box" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Overflow Ellipsis Example: this text will show ...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Word Wrap -->
+  <div class="tag-section">
+    <h3>Word Wrap</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="width:200px; word-wrap: break-word;">
+This paragraph has a verylongwordthatneedstobebroken properly.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Word Break -->
+  <div class="tag-section">
+    <h3>Word Break</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="word-break: keep-all;">
+Keep-all: thisisaverylongwordthatdoesnotbreak
+        </p>
+        <p class="text-box" style="word-break: break-word;">
+Break-word: thisisaverylongwordthatbreaks
+        </p>
+        <p class="text-box" style="word-break: break-all;">
+Break-all: thisisaverylongwordthatbreakseverywhere
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Text Spacing -->
+  <div class="tag-section">
+    <h3>Text Spacing</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="letter-spacing: -1px;">Letter Spacing -1px</p>
+        <p class="text-box" style="letter-spacing: 1px;">Letter Spacing 1px</p>
+        <p class="text-box" style="word-spacing: -5px;">Word Spacing -5px</p>
+        <p class="text-box" style="word-spacing: 5px;">Word Spacing 5px</p>
+        <p class="text-box" style="line-height: 80%;">Line Height 80%</p>
+        <p class="text-box" style="line-height: 2.3;">Line Height 2.3</p>
+        <div style="height:100px; border:1px solid black; text-align:center; line-height:100px;">Vertically Centered Text</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Text Position -->
+  <div class="tag-section">
+    <h3>Text Position</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style="text-align:left;">Left Align</p>
+        <p class="text-box" style="text-align:center;">Center Align</p>
+        <p class="text-box" style="text-align:right;">Right Align</p>
+        <p class="text-box" style="text-align:justify;">Justify Align</p>
+        <p class="text-box" style="text-indent:30px;">Text Indent 30px</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CSS Fonts -->
+  <div class="tag-section">
+    <h3>CSS Fonts</h3>
+    <div class="tag-demo">
+      <div class="head-demo">
+        <p class="text-box" style='font-family: "Helvetica Neue", "Segoe UI", sans-serif;'>Font Family Example</p>
+        <p class="text-box" style="font-size:2.5rem;">Font Size 2.5rem</p>
+        <p class="text-box" style="font-weight:bold;">Bold Text</p>
+        <p class="text-box" style="font-style:italic;">Italic Text</p>
+        <p class="text-box" style="font-variant:small-caps;">Small Caps Text</p>
+        <p class="text-box" style="font-family:'Dyna Puff', sans-serif;">@font-face Font Example</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
